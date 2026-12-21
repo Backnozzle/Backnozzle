@@ -35,7 +35,6 @@ Social:    ............. <a href="https://steamcommunity.com/profiles/7656119918
       <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" height="20" alt="TensorFlow" />
       <img src="https://img.shields.io/badge/Keras-FF0000?style=for-the-badge&logo=keras&logoColor=white" height="20" alt="Keras" />
       <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white" height="20" alt="Kaggle" />
-      <img src="https://img.shields.io/badge/opencv-%23fff.svg?style=for-the-badge&logo=opencv&logoColor=black" height="20" alt="OpenCV" />
       <img src="https://img.shields.io/badge/Google%20Colab-%23F9A825.svg?style=for-the-badge&logo=googlecolab&logoColor=black" height="20" alt="Google Colab" />
     </td>
   </tr>
